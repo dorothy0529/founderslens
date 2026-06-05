@@ -1,4 +1,75 @@
 {
-  "components": [],
-  "project_id": "8db73390-cd83-40c1-8ae0-f31f28a92add"
+  "components": [
+    {
+      "id": "chat_1",
+      "provider": "chat",
+      "name": "Chat",
+      "config": {
+        "hideForm": true,
+        "mode": "Source",
+        "parameters": {},
+        "type": "chat",
+        "name": "Chat"
+      },
+      "ui": {
+        "position": {
+          "x": 410,
+          "y": 450
+        },
+        "nodeType": "default",
+        "formDataValid": true
+      }
+    },
+    {
+      "id": "llm_anthropic_1",
+      "provider": "llm_anthropic",
+      "name": "Anthropic",
+      "config": {
+        "profile": "claude-sonnet-4-6",
+        "claude-sonnet-4-6": {},
+        "name": "Anthropic"
+      },
+      "ui": {
+        "position": {
+          "x": 610,
+          "y": 450
+        },
+        "nodeType": "default",
+        "formDataValid": false
+      },
+      "input": [
+        {
+          "lane": "questions",
+          "from": "chat_1"
+        }
+      ]
+    },
+    {
+      "id": "annotation_1",
+      "provider": "annotation",
+      "name": "Note",
+      "config": {
+        "content": "",
+        "bgColor": "var(--rr-annotation-bg-default)",
+        "fgColor": "var(--rr-text-primary)"
+      },
+      "ui": {
+        "position": {
+          "x": 630,
+          "y": 650
+        },
+        "nodeType": "annotation",
+        "formDataValid": true
+      }
+    }
+  ],
+  "project_id": "8db73390-cd83-40c1-8ae0-f31f28a92add",
+  "isLocked": false,
+  "snapToGrid": true,
+  "snapGridSize": [
+    10,
+    10
+  ],
+  "version": 1,
+  "docRevision": 3
 }
